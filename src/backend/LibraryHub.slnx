@@ -1,0 +1,18 @@
+<Solution>
+  <Folder Name="/Modules/" />
+  <Folder Name="/Modules/Catalog/">
+    <Project Path="Modules/Catalog/Catalog.Application/Catalog.Application.csproj" />
+    <Project Path="Modules/Catalog/Catalog.Contracts/Catalog.Contracts.csproj" />
+    <Project Path="Modules/Catalog/Catalog.Domain/Catalog.Domain.csproj" />
+    <Project Path="Modules/Catalog/Catalog.Infrastructure/Catalog.Infrastructure.csproj" />
+    <Project Path="Modules/Catalog/Catalog.Presentation/Catalog.Presentation.csproj" />
+  </Folder>
+  <Folder Name="/SharedKernel/">
+    <Project Path="SharedKernel/SharedKernel.Application/SharedKernel.Application.csproj" />
+    <Project Path="SharedKernel/SharedKernel.Contracts/SharedKernel.Contracts.csproj" />
+    <Project Path="SharedKernel/SharedKernel.Domain/SharedKernel.Domain.csproj" />
+    <Project Path="SharedKernel/SharedKernel.Infrastructure/SharedKernel.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/Tests/" />
+  <Folder Name="/Tests/Catalog.Tests/" />
+</Solution>

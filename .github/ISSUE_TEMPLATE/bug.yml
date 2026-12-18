@@ -1,0 +1,33 @@
+name: Bug Report
+description: Report unexpected behavior, race condition, or broken test
+title: "[BUG] "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Bug Description
+      description: What happened vs. what was expected?
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to Reproduce
+      value: |
+        1. 
+        2. 
+        3. 
+    validations:
+      required: true
+
+  - type: textarea
+    id: fix-criteria
+    attributes:
+      label: Acceptance Criteria for Fix
+      value: |
+        - [ ] Root cause identified and fixed
+        - [ ] Regression test added to prevent recurrence
+    validations:
+      required: true

@@ -1,6 +1,6 @@
 name: Feature / Engineering Task
 description: Propose a new feature, domain logic, or technical improvement
-title: "[FEAT]"
+title: "[FEAT] "
 labels: ["enhancement"]
 body:
   - type: textarea

@@ -1,0 +1,35 @@
+name: Feature / Engineering Task
+description: Propose a new feature, domain logic, or technical improvement
+title: "[FEAT]"
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: context
+    attributes:
+      label: Context & Goal
+      description: Why is this task needed? What business or engineering problem does it solve?
+      placeholder: As a user/system, I need... so that...
+    validations:
+      required: true
+
+  - type: textarea
+    id: acceptance-criteria
+    attributes:
+      label: Acceptance Criteria (Definition of Done)
+      description: Specific conditions that must be met for this issue to be closed.
+      value: |
+        - [ ] Core logic implemented according to requirements
+        - [ ] Edge cases and validation handled
+        - [ ] Unit / integration tests added and passing
+        - [ ] Documentation / API contracts updated (if applicable)
+    validations:
+      required: true
+
+  - type: textarea
+    id: tech-notes
+    attributes:
+      label: Technical Notes & Constraints
+      description: Optional architectural notes, DB schema ideas, or dependencies.
+      placeholder: Consider concurrency locks, specific HTTP status codes, etc.
+    validations:
+      required: false

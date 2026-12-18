@@ -1,0 +1,35 @@
+name: Documentation & Analysis
+description: Propose product analysis, architectural decision (ADR), or project documentation
+title: "[DOCS] "
+labels: ["documentation"]
+body:
+  - type: textarea
+    id: objective
+    attributes:
+      label: Objective & Scope
+      description: What needs to be analyzed, designed, or documented?
+      placeholder: Define MVP scope, design database schema, or write Product Vision...
+    validations:
+      required: true
+
+  - type: textarea
+    id: deliverables
+    attributes:
+      label: Deliverables & Acceptance Criteria
+      description: Specific artifacts or documents that must be produced to close this issue.
+      value: |
+        - [ ] Key questions and edge cases analyzed
+        - [ ] Document / diagram drafted and structured clearly
+        - [ ] Placed in the appropriate directory (e.g., `docs/` or `README.md`)
+        - [ ] Links and formatting verified
+    validations:
+      required: true
+
+  - type: textarea
+    id: references
+    attributes:
+      label: References & Open Questions
+      description: Optional links to related issues, inspiration, or open questions to resolve during analysis.
+      placeholder: Questions to answer or related domain constraints...
+    validations:
+      required: false
